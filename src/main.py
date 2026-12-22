@@ -1,0 +1,1 @@
+print("welcome to school fee collcetion and reciept manager")
