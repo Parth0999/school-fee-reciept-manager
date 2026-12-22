@@ -36,3 +36,47 @@ This project will use fictional student data and simulated payments. It will not
 ## 8. Team Members
 - Student 1: Parth
 - Student 2: Vishal
+## 9. Candidate Classes
+
+1. Student – Stores student details.
+2. FeePlan – Stores fee structure and payment schedule.
+3. Payment – Records student fee payments.
+4. Receipt – Generates payment receipts.
+
+## 10. Main Workflow
+
+1. Start the application.
+2. Register a student using fictional data.
+3. Create and assign a fee plan.
+4. Display the total fee amount.
+5. Record a simulated payment.
+6. Calculate the remaining balance.
+7. Generate a payment receipt.
+8. Display outstanding fee details.
+9. Exit the application.
+
+## 11. Data Fields
+
+### Student
+- student_id: Required, Unique
+- student_name: Required
+- class_name: Required
+- fee_plan_id: Required
+
+### FeePlan
+- fee_plan_id: Required, Unique
+- plan_name: Required
+- total_amount: Required
+- due_date: Required
+
+### Payment
+- payment_id: Required, Unique
+- student_id: Required
+- amount: Required
+- payment_date: Required
+
+### Receipt
+- receipt_id: Required, Unique
+- payment_id: Required, Unique
+- receipt_date: Required
+- amount: Required
